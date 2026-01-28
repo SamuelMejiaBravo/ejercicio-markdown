@@ -26,22 +26,22 @@ Aprender a escribir documentos claros y bonitos usando Markdown.
 2. ## 🔗 Enlaces
 
 Mi página favorita para aprender:
-- [<<WikiPedia>>](<<(https://es.wikipedia.org/wiki/Wikipedia:Portada)>>)
+- [WikiPedia]((https://es.wikipedia.org/wiki/Wikipedia:Portada))
 
 Un video recomendado:
-- [<<I made the worlds most dangerous pool stick>>](<<https://www.youtube.com/watch?v=cr1KaZ11KCo>>)
+- [I made the worlds most dangerous pool stick](https://www.youtube.com/watch?v=cr1KaZ11KCo)
 
 3. ## 🖼️ Fotos
 
-![Imagen de ejemplo en línea](<<https://etniasdelmundo.com/wp-content/uploads/2020/11/Batalla-de-Verd%C3%BAn-4.jpg>>)
-![Mi imagen local](img/verdun.jpg>>)
+![Imagen de ejemplo en línea](https://etniasdelmundo.com/wp-content/uploads/2020/11/Batalla-de-Verd%C3%BAn-4.jpg)
+![Mi imagen local](img/verdun.jpg)
 
 4. ## 🤖 Emojis
 
 ## 🌈 Emojis con intención
 
-Hoy me siento: <<🙂>>
-Mis herramientas favoritas: <<💻 🧠 🔧>>
+Hoy me siento: 🙂
+Mis herramientas favoritas: 💻 🧠 🔧
 
 5. ## 🖥️ Código en bloque:
 
@@ -56,9 +56,9 @@ print(saludar("mundo"))
 
 | Tema | ¿Qué aprendí? |
 |------|----------------|
-| Títulos | <<Aprendí a diferenciar la jerarquía de títulos H1, H2 y H3.>> |
-| Links | <<Aprendí a poner enlaces que están dentro del texto a través del uso de corchetes y paréntesis.>> |
-| Imágenes | <<Aprendí a agregar imágenes locales y en línea utilizando la dirección local o en su defencto, en línea.>> |
+| Títulos | Aprendí a diferenciar la jerarquía de títulos H1, H2 y H3. |
+| Links | Aprendí a poner enlaces que están dentro del texto a través del uso de corchetes y paréntesis. |
+| Imágenes | Aprendí a agregar imágenes locales y en línea utilizando la dirección local o en su defencto, en línea. |
 
 ### Checklist
 - [✅] Agregué títulos
